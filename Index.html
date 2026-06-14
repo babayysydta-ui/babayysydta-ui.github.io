@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+    <style>
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        
+        .gallery-container img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-container img:hover {
+            transform: scale(1.05);
+        }
+        </style>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Babaei Industrial Group</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Vazirmatn', sans-serif;}
+
+    body {
+        background-color: #111;
+        color: rgb(255, 255, 255);
+        line-height: 1.8;
+    }
+
+    header {
+        background-color: black;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 50px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 2px solid rgb(0, 55, 255);
+    }
+
+    header .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: gold;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: gold;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 60px 20px;
+        background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://via.placeholder.com/1400x500') no-repeat center/cover;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        color: gold;
+    }
+
+    .hero p {
+        font-size: 18px;
+        margin-top: 15px;
+    }
+
+    section {
+        padding: 50px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        color: gold;
+        font-size: 28px;
+    }
+
+    /* خدمات */
+    .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .service-card {
+        background-color: #1a1a1a;
+        padding: 20px;
+        border-radius: 15px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 1px solid gold;
+    }
+
+    .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgb(70, 5, 221);
+    }
+
+    .service-card img {
+        width: 80px;
+        margin-bottom: 15px;
+    }
+
+    /* نمونه کارها */
+    .slideshow {
+        position: relative;
+        max-width: 100%;
+        height: 400px;
+        overflow: hidden;
+        border-radius: 15px;
+        border: 2px solid rgb(255, 17, 0);
+        box-shadow: 0 5px 15px rgb(70, 5, 221);
+    }
+
+    .slides {
+        display: flex;
+        width: 500%;
+        animation: slide 20s infinite;
+    }
+
+    .slides img {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    @keyframes slide {
+        0% {transform: translateX(0);}
+        20% {transform: translateX(0);}
+        25% {transform: translateX(-100%);}
+        45% {transform: translateX(-100%);}
+        50% {transform: translateX(-200%);}
+        70% {transform: translateX(-200%);}
+        75% {transform: translateX(-300%);}
+        95% {transform: translateX(-300%);}
+        100% {transform: translateX(0);}
+    }
+
+    /* تماس */
+    .contact {
+        text-align: center;
+    }
+
+    .contact p {
+        margin: 10px 0;
+    }
+
+    .contact a {
+        color: gold;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        border-top: 2px solid gold;
+        margin-top: 40px;
+        background-color: #2a732f;
+        color: rgb(255, 255, 255);
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">گروه صنعتی بابایی</div>
+    <nav>
+        <a href="#services">خدمات</a>
+        <a href="#contact">تماس</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>پله‌هایی با طراحی ماندگار و اجرای حرفه‌ای</h1>
+    <p>گروه صنعتی بابایی با سال‌ها تجربه در ساخت و نصب انواع پله‌های گرد فلزی و بتنی، کیفیت، استحکام و زیبایی را در اولویت قرار می‌دهد. سفارش، طراحی و اجرا با متریال مرغوب و قیمت رقابتی.</p>
+</section>
+
+<section id="services">
+    <h2>خدمات ما</h2>
+    <div class="services">
+        <div class="service-card">
+            <h3>ساخت پله گرد فلزی و بتنی</h3>
+            <p>طراحی و اجرای انواع پله گرد با متریال درجه یک و ظاهری لوکس و مدرن</p>   
+        </div>
+        <div class="service-card">
+            <h3>طراحی سفارشی</h3>
+            <p>طراحی پله مطابق سلیقه مشتری و فضای مورد نظر.</p>
+        </div>
+        <div class="service-card">
+            <h3>نصب و اجرا</h3>
+            <p>نصب دقیق و اصولی پله با رعایت استانداردها و ایمنی.</p>
+        </div>
+    </div>
+</section>
+
+<section class="gallery">
+    <h2>نمونه کارها</h2>
+    <div class="gallery-container">
+        <img src="https://technotabligh.ir/agahimedia/agahi_3988_14001206010004_2.jpeg" alt="نمونه کار 2">
+        <img src="https://technotabligh.ir/agahimedia/agahi_3988_14001206010000_.jpeg" alt="نمونه کار 3">
+        <img src="https://s6.uupload.ir/files/save_۲۰۲۵۰۴۰۶_۱۹۰۳۲۳_kwmp.jpg" alt="نمونه کار 3">
+        <img src="https://s6.uupload.ir/files/img_۲۰۲۵۰۸۰۸_۲۳۳۶۴۸_ee4m.jpg" alt="نمونه کار 3">
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>راه‌های ارتباطی</h2>
+    <p><a href=>آدرس: </a>مازندران . بابلسر بلوار بسیج بین بسیج 5 و 7 </p>
+    <p>📞 <a href="tel:09113149674">09113149674</a> (واتساپ و ایتا)</p>
+    <p>📞 <a href="tel:09117939674">09117939674</a></p>
+    <p>.</p>
+    <p>.</p>
+    <h2>گروه صنعتی بابایی</h2>
+</section>
+
+<footer>
+    &copy; ساخته شده توسط (عطا بابایی)
+</footer>
+
+</body>
+</html>
